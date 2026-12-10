@@ -15,14 +15,10 @@
         "format": "Blu-ray",
         "region": "Region B",
         "releaseUrl": "https://www.secondrundvd.com/release_valerieBD.html",
-        "blurayUrl": "https://www.blu-ray.com/Valerie-and-Her-Week-of-Wonders/143917/",
+        "blurayUrl": "https://www.blu-ray.com/movies/Valerie-and-Her-Week-of-Wonders-Blu-ray/256454/",
         "coverUrl": "./covers/sr-valerie.jpg",
-        "fallbackImageUrl": "https://www.secondrundvd.com/images/boxshots/large/valerieBD.jpg",
-        "scores": {
-          "lb": 4.0,
-          "video": 4.5,
-          "audio": 4.0
-        },
+        "fallbackImageUrl": "https://images.static-bluray.com/movies/covers/256454_large.jpg",
+        "scores": { "lb": 4.0, "video": 4.5, "audio": 4.0 },
         "specs": {
           "video": "1080p AVC (NFA HD Master)",
           "audio": "Czech LPCM 2.0 Mono",
@@ -35,6 +31,33 @@
         ],
         "verdict": "Strong Region B pressing from Second Run with archival shorts and booklet.",
         "notes": "Sourced from the Czech NFA restoration."
+      },
+      {
+        "id": "cc-valerie",
+        "label": "The Criterion Collection",
+        "spine": "Spine #761",
+        "format": "Blu-ray",
+        "region": "Region A",
+        "releaseUrl": "https://www.criterion.com/films/27860-valerie-and-her-week-of-wonders",
+        "blurayUrl": "https://www.blu-ray.com/movies/Valerie-and-Her-Week-of-Wonders-Blu-ray/129220/",
+        "coverUrl": "./covers/cc-valerie.jpg",
+        "fallbackImageUrl": "https://images.static-bluray.com/movies/covers/129220_large.jpg",
+        "scores": { "lb": 4.0, "video": 4.5, "audio": 4.5 },
+        "specs": {
+          "video": "1080p AVC (4K Digital Restoration)",
+          "audio": "Czech LPCM 1.0 Mono",
+          "subtitles": "English (Optional)",
+          "disc": "BD-50"
+        },
+        "specialFeatures": [
+          "Three early shorts by Jaromil Jireš (Uncle, Footprints, The Hall of Lost Footsteps)",
+          "Interview with Czechoslovak film scholar Peter Hames",
+          "2006 interviews with Jaroslava Schallerová and Jan Klusák",
+          "Alternate 2007 psych-folk soundtrack by the Valerie Project",
+          "Booklet essay by critic Jana Prikryl"
+        ],
+        "verdict": "Definitive Region A package with the alternate Valerie Project score and 4K restoration.",
+        "notes": "Criterion Spine #761."
       }
     ]
   },
@@ -57,11 +80,7 @@
         "blurayUrl": "https://www.blu-ray.com/movies/The-Cassandra-Cat-Blu-ray/315693/",
         "coverUrl": "./covers/sr-cassandra.jpg",
         "fallbackImageUrl": "https://www.secondrundvd.com/images/boxshots/large/cassandraBD.jpg",
-        "scores": {
-          "lb": 4.1,
-          "video": 4.5,
-          "audio": 4.0
-        },
+        "scores": { "lb": 4.1, "video": 4.5, "audio": 4.0 },
         "specs": {
           "video": "1080p AVC (4K NFA Restoration)",
           "audio": "Czech LPCM 2.0 Mono (24-bit)",
@@ -70,10 +89,481 @@
         },
         "specialFeatures": [
           "Tony Rayns video appreciation",
-          "Archival featurettes and booklet"
+          "Archival featurettes and illustrated booklet"
         ],
         "verdict": "Region-free Second Run release from the 4K Czech NFA restoration.",
         "notes": "Uses Letterboxd's when-the-cat-comes slug."
+      }
+    ]
+  },
+  {
+    "canonicalId": "daisies-1966",
+    "title": "Daisies",
+    "originalTitle": "Sedmikrásky",
+    "year": 1966,
+    "director": "Věra Chytilová",
+    "aspectRatio": "1.37:1",
+    "letterboxdUrl": "https://letterboxd.com/film/daisies/",
+    "editions": [
+      {
+        "id": "cc-daisies",
+        "label": "The Criterion Collection",
+        "spine": "Spine #1157",
+        "format": "Blu-ray",
+        "region": "Region A",
+        "releaseUrl": "https://www.criterion.com/films/27854-daisies",
+        "blurayUrl": "https://www.blu-ray.com/movies/Daisies-Blu-ray/321108/",
+        "coverUrl": "./covers/cc-daisies.jpg",
+        "fallbackImageUrl": "https://images.static-bluray.com/movies/covers/321108_large.jpg",
+        "scores": { "lb": 4.2, "video": 4.5, "audio": 4.5 },
+        "specs": {
+          "video": "1080p AVC (4K Digital Restoration)",
+          "audio": "Czech LPCM 1.0 Mono",
+          "subtitles": "English (Optional)",
+          "disc": "BD-50"
+        },
+        "specialFeatures": [
+          "Audio commentary by film scholars Daniel Bird and Peter Hames",
+          "Interview with film programmer Irena Kovarova",
+          "2002 documentary on director Věra Chytilová",
+          "Documentary on Chytilová, Jaroslav Kučera, and Ester Krumbachová",
+          "Two 1962 Chytilová shorts: A Bagful of Fleas and Ceiling",
+          "Booklet essay by critic Carmen Gray"
+        ],
+        "verdict": "Definitive 4K-sourced Region A edition with scholar commentary and early Chytilová shorts.",
+        "notes": "Criterion Spine #1157."
+      },
+      {
+        "id": "sr-daisies",
+        "label": "Second Run",
+        "spine": "SRBD 048",
+        "format": "Blu-ray",
+        "region": "Region Free (A/B/C)",
+        "releaseUrl": "https://www.secondrundvd.com/release_daisies.html",
+        "blurayUrl": "https://www.blu-ray.com/movies/Daisies-Blu-ray/213939/",
+        "coverUrl": "./covers/sr-daisies.jpg",
+        "fallbackImageUrl": "https://www.secondrundvd.com/images/boxshots/large/daisiesBD.jpg",
+        "scores": { "lb": 4.2, "video": 4.0, "audio": 4.0 },
+        "specs": {
+          "video": "1080p AVC (Director-Approved HD Master)",
+          "audio": "Czech LPCM 2.0 Mono",
+          "subtitles": "English (Optional)",
+          "disc": "BD-50"
+        },
+        "specialFeatures": [
+          "Journey (Cesta) — 53-minute documentary portrait of Věra Chytilová by Jasmina Blaževič",
+          "Booklet essay by Peter Hames"
+        ],
+        "verdict": "Great region-free UK edition featuring the 53-minute Chytilová documentary Journey.",
+        "notes": "Pre-4K NFA HD master."
+      }
+    ]
+  },
+  {
+    "canonicalId": "the-cremator-1969",
+    "title": "The Cremator",
+    "originalTitle": "Spalovač mrtvol",
+    "year": 1969,
+    "director": "Juraj Herz",
+    "aspectRatio": "1.66:1",
+    "letterboxdUrl": "https://letterboxd.com/film/the-cremator/",
+    "editions": [
+      {
+        "id": "cc-cremator",
+        "label": "The Criterion Collection",
+        "spine": "Spine #1024",
+        "format": "Blu-ray",
+        "region": "Region A",
+        "releaseUrl": "https://www.criterion.com/films/27853-the-cremator",
+        "blurayUrl": "https://www.blu-ray.com/movies/The-Cremator-Blu-ray/249649/",
+        "coverUrl": "./covers/cc-cremator.jpg",
+        "fallbackImageUrl": "https://images.static-bluray.com/movies/covers/249649_large.jpg",
+        "scores": { "lb": 4.3, "video": 4.5, "audio": 4.5 },
+        "specs": {
+          "video": "1080p AVC (4K NFA Restoration)",
+          "audio": "Czech LPCM 1.0 Mono",
+          "subtitles": "English (Optional)",
+          "disc": "BD-50"
+        },
+        "specialFeatures": [
+          "Archival interview with director Juraj Herz",
+          "Early Juraj Herz short films",
+          "Video essay and booklet essay"
+        ],
+        "verdict": "Cleaner 4K restoration encode with stronger black-level stability than the earlier UK Blu-ray.",
+        "notes": "Restored at UPP and Soundsquare in Prague."
+      },
+      {
+        "id": "sr-cremator",
+        "label": "Second Run",
+        "spine": "SRBD 009",
+        "format": "Blu-ray",
+        "region": "Region B",
+        "releaseUrl": "https://www.secondrundvd.com/browse3.html",
+        "blurayUrl": "https://www.blu-ray.com/movies/The-Cremator-Blu-ray/192053/",
+        "coverUrl": "./covers/sr-cremator.jpg",
+        "fallbackImageUrl": "https://images.static-bluray.com/movies/covers/192053_large.jpg",
+        "scores": { "lb": 4.3, "video": 4.0, "audio": 4.0 },
+        "specs": {
+          "video": "1080p AVC",
+          "audio": "Czech LPCM 2.0 Mono",
+          "subtitles": "English (Optional)",
+          "disc": "BD-50"
+        },
+        "specialFeatures": [
+          "Projection Booth podcast audio commentary",
+          "Archival interview and booklet essay"
+        ],
+        "verdict": "Solid UK option with exclusive Projection Booth commentary, though Criterion has the cleaner master.",
+        "notes": "Second Run SRBD 009."
+      }
+    ]
+  },
+  {
+    "canonicalId": "diamonds-of-the-night-1964",
+    "title": "Diamonds of the Night",
+    "originalTitle": "Démanty noci",
+    "year": 1964,
+    "director": "Jan Němec",
+    "aspectRatio": "1.37:1",
+    "letterboxdUrl": "https://letterboxd.com/film/diamonds-of-the-night/",
+    "editions": [
+      {
+        "id": "cc-diamonds",
+        "label": "The Criterion Collection",
+        "spine": "Spine #969",
+        "format": "Blu-ray",
+        "region": "Region A",
+        "releaseUrl": "https://www.criterion.com/films/29375-diamonds-of-the-night",
+        "blurayUrl": "https://www.blu-ray.com/movies/Diamonds-of-the-Night-Blu-ray/230472/",
+        "coverUrl": "./covers/cc-diamonds.jpg",
+        "fallbackImageUrl": "https://images.static-bluray.com/movies/covers/230472_large.jpg",
+        "scores": { "lb": 4.1, "video": 4.5, "audio": 4.5 },
+        "specs": {
+          "video": "1080p AVC (4K NFA Restoration)",
+          "audio": "Czech/German LPCM 1.0 Mono",
+          "subtitles": "English (Optional)",
+          "disc": "BD-50"
+        },
+        "specialFeatures": [
+          "2009 interview with director Jan Němec",
+          "A Loaf of Bread (1960) — Němec's student thesis film",
+          "Arnošt Lustig Through the Eyes of Jan Němec (1993 documentary)",
+          "Interview with Irena Kovarova and video essay by James Quandt",
+          "Booklet essay by Michael Atkinson"
+        ],
+        "verdict": "More thoroughly cleaned-up 4K restoration presentation plus the essential 1960 short A Loaf of Bread.",
+        "notes": "Criterion Spine #969."
+      },
+      {
+        "id": "sr-diamonds",
+        "label": "Second Run",
+        "spine": "SRBD 018",
+        "format": "Blu-ray",
+        "region": "Region B",
+        "releaseUrl": "https://www.secondrundvd.com/browse3.html",
+        "blurayUrl": "https://www.blu-ray.com/movies/Diamonds-of-the-Night-Blu-ray/205194/",
+        "coverUrl": "./covers/sr-diamonds.jpg",
+        "fallbackImageUrl": "https://images.static-bluray.com/movies/covers/205194_large.jpg",
+        "scores": { "lb": 4.1, "video": 4.0, "audio": 4.0 },
+        "specs": {
+          "video": "1080p AVC (4K NFA Restoration)",
+          "audio": "Czech/German LPCM 2.0 Mono",
+          "subtitles": "English (Optional)",
+          "disc": "BD-50"
+        },
+        "specialFeatures": [
+          "Archival interviews and video appreciation",
+          "Illustrated booklet with critical essay"
+        ],
+        "verdict": "Sourced from the same 4K Czech NFA master with slightly less digital cleanup than Criterion.",
+        "notes": "Second Run SRBD 018."
+      }
+    ]
+  },
+  {
+    "canonicalId": "the-fabulous-baron-munchausen-1961",
+    "title": "The Fabulous Baron Munchausen",
+    "originalTitle": "Baron Prášil",
+    "year": 1961,
+    "director": "Karel Zeman",
+    "aspectRatio": "1.37:1",
+    "letterboxdUrl": "https://letterboxd.com/film/the-fabulous-baron-munchausen/",
+    "editions": [
+      {
+        "id": "sr-munchausen",
+        "label": "Second Run",
+        "spine": "SRBD 006",
+        "format": "Blu-ray",
+        "region": "Region Free (A/B/C)",
+        "releaseUrl": "https://www.secondrundvd.com/release_munchausen.html",
+        "blurayUrl": "https://www.blu-ray.com/movies/The-Fabulous-Baron-Munchausen-Blu-ray/179349/",
+        "coverUrl": "./covers/sr-munchausen.jpg",
+        "fallbackImageUrl": "https://www.secondrundvd.com/images/boxshots/large/munchausen.jpg",
+        "scores": { "lb": 4.2, "video": 4.5, "audio": 4.5 },
+        "specs": {
+          "video": "1080p AVC (4K Restoration)",
+          "audio": "Czech LPCM 2.0 Dual Mono (24-bit)",
+          "subtitles": "English (Optional)",
+          "disc": "BD-50"
+        },
+        "specialFeatures": [
+          "Film Adventurer Karel Zeman (2015, 102 min) feature-length documentary",
+          "Filmed appreciation by Michael Brooke",
+          "Archival Karel Zeman featurettes and special effects breakdown",
+          "14-page booklet essay by Graham Williamson"
+        ],
+        "verdict": "Standalone region-free Blu-ray featuring the 102-minute documentary Film Adventurer Karel Zeman.",
+        "notes": "Second Run SRBD 006."
+      },
+      {
+        "id": "cc-munchausen",
+        "label": "The Criterion Collection",
+        "spine": "Spine #1017",
+        "format": "Blu-ray (Box Set)",
+        "region": "Region A",
+        "releaseUrl": "https://www.criterion.com/films/29652-the-fabulous-baron-munchausen",
+        "blurayUrl": "https://www.blu-ray.com/movies/The-Fabulous-Baron-Munchausen-Blu-ray/257113/",
+        "coverUrl": "./covers/cc-munchausen.jpg",
+        "fallbackImageUrl": "https://images.static-bluray.com/movies/covers/257113_large.jpg",
+        "scores": { "lb": 4.2, "video": 4.5, "audio": 4.5 },
+        "specs": {
+          "video": "1080p AVC (4K Restoration)",
+          "audio": "Czech LPCM 1.0 Mono",
+          "subtitles": "English (Optional)",
+          "disc": "BD-50 (Three Fantastic Journeys Set)"
+        },
+        "specialFeatures": [
+          "Bundled in Three Fantastic Journeys by Karel Zeman with Journey to the Beginning of Time and Invention for Destruction",
+          "Pop-up book style collector packaging and booklet"
+        ],
+        "verdict": "Best choice if you want all three Zeman restorations together in Criterion's pop-up set.",
+        "notes": "Criterion Spine #1017."
+      }
+    ]
+  },
+  {
+    "canonicalId": "ikarie-xb-1-1963",
+    "title": "Ikarie XB 1",
+    "originalTitle": "Ikarie XB 1",
+    "year": 1963,
+    "director": "Jindřich Polák",
+    "aspectRatio": "2.35:1",
+    "letterboxdUrl": "https://letterboxd.com/film/ikarie-xb-1/",
+    "editions": [
+      {
+        "id": "sr-ikarie",
+        "label": "Second Run",
+        "spine": "SRBD 020",
+        "format": "Blu-ray",
+        "region": "Region Free (A/B/C)",
+        "releaseUrl": "https://www.secondrundvd.com/release_ikarie.html",
+        "blurayUrl": "https://www.blu-ray.com/movies/Ikarie-XB-1-Blu-ray/233454/",
+        "coverUrl": "./covers/sr-ikarie.jpg",
+        "fallbackImageUrl": "https://images.static-bluray.com/movies/covers/233454_large.jpg",
+        "scores": { "lb": 3.8, "video": 4.0, "audio": 4.5 },
+        "specs": {
+          "video": "1080p AVC (4K NFA Restoration)",
+          "audio": "Czech LPCM 2.0 Mono",
+          "subtitles": "English (Optional)",
+          "disc": "BD-50"
+        },
+        "specialFeatures": [
+          "Filmed appreciation by critic Kim Newman (12 min)",
+          "Opening credits for the U.S. AIP re-edit Voyage to the End of the Universe",
+          "4K restoration trailer and photo gallery",
+          "20-page booklet with essay by Michael Brooke"
+        ],
+        "verdict": "Complete uncut Czech version in 2.35:1 CinemaScope with Kim Newman appreciation.",
+        "notes": "Second Run SRBD 020."
+      }
+    ]
+  },
+  {
+    "canonicalId": "the-pied-piper-1986",
+    "title": "The Pied Piper",
+    "originalTitle": "Krysař",
+    "year": 1986,
+    "director": "Jiří Barta",
+    "aspectRatio": "1.37:1",
+    "letterboxdUrl": "https://letterboxd.com/film/the-pied-piper-1986/",
+    "editions": [
+      {
+        "id": "dc-pied-piper",
+        "label": "Deaf Crocodile",
+        "spine": "DC-019 (2-Disc Edition)",
+        "format": "Blu-ray",
+        "region": "Region A",
+        "releaseUrl": "https://deafcrocodile.com/blogs/news/the-pied-piper-jiri-barta-shorts-2-disc-edition-1",
+        "blurayUrl": "https://www.blu-ray.com/movies/The-Pied-Piper-and-JiAi-Barta-Shorts-Blu-ray/389039/",
+        "coverUrl": "./covers/dc-pied-piper.jpg",
+        "fallbackImageUrl": "https://images.static-bluray.com/movies/covers/389039_large.jpg",
+        "scores": { "lb": 4.2, "video": 4.5, "audio": 4.5 },
+        "specs": {
+          "video": "1080p AVC (New Restoration, Fidelity in Motion Encode)",
+          "audio": "Czech DTS-HD MA 2.0 Mono",
+          "subtitles": "English (Optional)",
+          "disc": "2x BD-50"
+        },
+        "specialFeatures": [
+          "Six restored Jiří Barta short films including The Club of the Laid Off and The Last Theft",
+          "Video interview with Jiří Barta moderated by Dennis Bartok",
+          "Audio commentary by Irena Kovarova and Peter Hames",
+          "Visual essay by Irena Kovarova and Peter Hames",
+          "60-page illustrated book (Deluxe Edition)"
+        ],
+        "verdict": "Essential 2-disc Deaf Crocodile edition authored by Fidelity in Motion with six Barta shorts.",
+        "notes": "Deaf Crocodile 2-Disc Edition."
+      }
+    ]
+  },
+  {
+    "canonicalId": "zerograd-1988",
+    "title": "Zerograd",
+    "originalTitle": "Город Зеро",
+    "year": 1988,
+    "director": "Karen Shakhnazarov",
+    "aspectRatio": "1.37:1",
+    "letterboxdUrl": "https://letterboxd.com/film/zerograd/",
+    "editions": [
+      {
+        "id": "dc-zerograd",
+        "label": "Deaf Crocodile",
+        "spine": "DC-006",
+        "format": "Blu-ray",
+        "region": "Region A",
+        "releaseUrl": "https://deafcrocodile.com/products/zerograd-blu-ray",
+        "blurayUrl": "https://www.blu-ray.com/movies/Zerograd-aka-City-Zero-Blu-ray/325083/",
+        "coverUrl": "./covers/dc-zerograd.jpg",
+        "fallbackImageUrl": "https://images.static-bluray.com/movies/covers/325083_large.jpg",
+        "scores": { "lb": 3.9, "video": 4.5, "audio": 4.5 },
+        "specs": {
+          "video": "1080p AVC (2K Mosfilm Restoration)",
+          "audio": "Russian DTS-HD MA 2.0 Mono",
+          "subtitles": "English (Optional)",
+          "disc": "BD-50"
+        },
+        "specialFeatures": [
+          "58-minute video interview with director Karen Shakhnazarov",
+          "Audio commentary by critic Samm Deighan",
+          "8-page booklet essay by Chris D."
+        ],
+        "verdict": "First-ever U.S. Blu-ray of Shakhnazarov's Kafkaesque satire with an hour-long director interview.",
+        "notes": "Music by Eduard Artemyev."
+      }
+    ]
+  },
+  {
+    "canonicalId": "sampo-1959",
+    "title": "Sampo",
+    "originalTitle": "Sampo / Сампо",
+    "year": 1959,
+    "director": "Aleksandr Ptushko",
+    "aspectRatio": "2.35:1",
+    "letterboxdUrl": "https://letterboxd.com/film/sampo/",
+    "editions": [
+      {
+        "id": "dc-sampo",
+        "label": "Deaf Crocodile",
+        "spine": "DC-004",
+        "format": "Blu-ray",
+        "region": "Region A/B",
+        "releaseUrl": "https://deafcrocodile.com/products/sampo-blu-ray",
+        "blurayUrl": "https://www.blu-ray.com/movies/Sampo-Blu-ray/319459/",
+        "coverUrl": "./covers/dc-sampo.jpg",
+        "fallbackImageUrl": "https://images.static-bluray.com/movies/covers/319459_large.jpg",
+        "scores": { "lb": 3.7, "video": 4.5, "audio": 4.5 },
+        "specs": {
+          "video": "1080p AVC (4K KAVI Restoration)",
+          "audio": "Finnish DTS-HD MA 2.0",
+          "subtitles": "English (Optional)",
+          "disc": "BD-50"
+        },
+        "specialFeatures": [
+          "Audio commentary track by Steve Bissette",
+          "Russian Fantastika Essay — Part Two by Alan Upchurch",
+          "30-page illustrated booklet with appreciation by Dennis Bartok"
+        ],
+        "verdict": "Restores the complete 91-minute Finnish-language CinemaScope cut (far superior to The Day the Earth Froze).",
+        "notes": "4K restoration by KAVI (Finnish National Audiovisual Institute)."
+      }
+    ]
+  },
+  {
+    "canonicalId": "planet-of-the-vampires-1965",
+    "title": "Planet of the Vampires",
+    "originalTitle": "Terrore nello spazio",
+    "year": 1965,
+    "director": "Mario Bava",
+    "aspectRatio": "1.85:1",
+    "letterboxdUrl": "https://letterboxd.com/film/planet-of-the-vampires/",
+    "editions": [
+      {
+        "id": "rad-potv-4k",
+        "label": "Radiance Films",
+        "spine": "RAD053BD / UHD",
+        "format": "4K UHD + Blu-ray",
+        "region": "Region Free (4K) / Region A/B",
+        "releaseUrl": "https://www.radiancefilms.co.uk/products/planet-of-the-vampires",
+        "blurayUrl": "https://www.blu-ray.com/movies/Planet-of-the-Vampires-4K-Blu-ray/416288/",
+        "coverUrl": "./covers/rad-potv-4k.jpg",
+        "fallbackImageUrl": "https://images.static-bluray.com/movies/covers/416288_large.jpg",
+        "scores": { "lb": 3.6, "video": 4.5, "audio": 4.0 },
+        "specs": {
+          "video": "2160p HEVC (Dolby Vision / HDR10)",
+          "audio": "Italian & English DTS-HD MA 2.0 Mono + Alternate Kendall Schmidt Score",
+          "subtitles": "English / English SDH",
+          "disc": "BD-66 + BD-50"
+        },
+        "specialFeatures": [
+          "Includes both Italian (89 min) and English (88 min) versions plus alternate Kendall Schmidt score",
+          "Archival audio commentary by Tim Lucas",
+          "Transmissions from a Haunted World documentary on Mario Bava and gothic sci-fi",
+          "Archival interview with Lamberto Bava (13 min)",
+          "17-minute Super 8 reconstruction Planet der Vampire",
+          "80-page book and 20-page booklet (Limited Edition)"
+        ],
+        "verdict": "Comprehensive Radiance release with both language cuts, alternate score, and Tim Lucas commentary.",
+        "notes": "Radiance Films Limited Edition."
+      }
+    ]
+  },
+  {
+    "canonicalId": "dark-city-1998",
+    "title": "Dark City",
+    "originalTitle": "Dark City",
+    "year": 1998,
+    "director": "Alex Proyas",
+    "aspectRatio": "2.39:1",
+    "letterboxdUrl": "https://letterboxd.com/film/dark-city-1998/",
+    "editions": [
+      {
+        "id": "arrow-dark-city-4k",
+        "label": "Arrow Video",
+        "spine": "AV680",
+        "format": "4K UHD (2-Disc Limited Edition)",
+        "region": "Region Free (4K)",
+        "releaseUrl": "https://www.arrowfilms.com/p/dark-city-limited-edition-4k-uhd/16418582/",
+        "blurayUrl": "https://www.blu-ray.com/movies/Dark-City-4K-Blu-ray/385227/",
+        "coverUrl": "./covers/arrow-dark-city-4k.jpg",
+        "fallbackImageUrl": "https://images.static-bluray.com/movies/covers/385227_large.jpg",
+        "scores": { "lb": 3.9, "video": 5.0, "audio": 5.0 },
+        "specs": {
+          "video": "2160p HEVC (New 4K OCN Scan, Dolby Vision / HDR10, Approved by DP Dariusz Wolski)",
+          "audio": "English Dolby Atmos, TrueHD 7.1, DTS-HD MA 5.1 & 2.0",
+          "subtitles": "English SDH",
+          "disc": "2x BD-100"
+        },
+        "specialFeatures": [
+          "Includes both the Director's Cut and Theatrical Cut in 4K Dolby Vision",
+          "2025 audio commentary by director Alex Proyas",
+          "2025 commentary by film critics Craig Anderson, Bruce Isaacs, and Herschel Isaacs",
+          "Archival commentaries by Alex Proyas (2008), Lem Dobbs & David S. Goyer, and Roger Ebert",
+          "Return to Dark City (59 min) new making-of documentary",
+          "60-page collector's book, Shell Beach postcard, and Dr. Schreber business card"
+        ],
+        "verdict": "Reference-grade 4K restoration supervised by DP Dariusz Wolski with both cuts and new Atmos audio.",
+        "notes": "Arrow Video Limited Edition."
       }
     ]
   }
