@@ -18,7 +18,11 @@
         "blurayUrl": "https://www.blu-ray.com/movies/Valerie-and-Her-Week-of-Wonders-Blu-ray/256454/",
         "coverUrl": "./covers/sr-valerie.jpg",
         "fallbackImageUrl": "https://images.static-bluray.com/movies/covers/256454_large.jpg",
-        "scores": { "lb": 4.0, "video": 4.5, "audio": 4.0 },
+        "scores": {
+          "lb": 4.0,
+          "video": 4.5,
+          "audio": 4.0
+        },
         "specs": {
           "video": "1080p AVC (NFA HD Master)",
           "audio": "Czech LPCM 2.0 Mono",
@@ -42,7 +46,11 @@
         "blurayUrl": "https://www.blu-ray.com/movies/Valerie-and-Her-Week-of-Wonders-Blu-ray/129220/",
         "coverUrl": "./covers/cc-valerie.jpg",
         "fallbackImageUrl": "https://images.static-bluray.com/movies/covers/129220_large.jpg",
-        "scores": { "lb": 4.0, "video": 4.5, "audio": 4.5 },
+        "scores": {
+          "lb": 4.0,
+          "video": 4.5,
+          "audio": 4.5
+        },
         "specs": {
           "video": "1080p AVC (4K Digital Restoration)",
           "audio": "Czech LPCM 1.0 Mono",
@@ -80,7 +88,11 @@
         "blurayUrl": "https://www.blu-ray.com/movies/The-Cassandra-Cat-Blu-ray/315693/",
         "coverUrl": "./covers/sr-cassandra.jpg",
         "fallbackImageUrl": "https://www.secondrundvd.com/images/boxshots/large/cassandraBD.jpg",
-        "scores": { "lb": 4.1, "video": 4.5, "audio": 4.0 },
+        "scores": {
+          "lb": 4.1,
+          "video": 4.5,
+          "audio": 4.0
+        },
         "specs": {
           "video": "1080p AVC (4K NFA Restoration)",
           "audio": "Czech LPCM 2.0 Mono (24-bit)",
@@ -115,7 +127,11 @@
         "blurayUrl": "https://www.blu-ray.com/movies/Daisies-Blu-ray/321108/",
         "coverUrl": "./covers/cc-daisies.jpg",
         "fallbackImageUrl": "https://images.static-bluray.com/movies/covers/321108_large.jpg",
-        "scores": { "lb": 4.2, "video": 4.5, "audio": 4.5 },
+        "scores": {
+          "lb": 4.2,
+          "video": 4.5,
+          "audio": 4.5
+        },
         "specs": {
           "video": "1080p AVC (4K Digital Restoration)",
           "audio": "Czech LPCM 1.0 Mono",
@@ -143,7 +159,11 @@
         "blurayUrl": "https://www.blu-ray.com/movies/Daisies-Blu-ray/213939/",
         "coverUrl": "./covers/sr-daisies.jpg",
         "fallbackImageUrl": "https://www.secondrundvd.com/images/boxshots/large/daisiesBD.jpg",
-        "scores": { "lb": 4.2, "video": 4.0, "audio": 4.0 },
+        "scores": {
+          "lb": 4.2,
+          "video": 4.0,
+          "audio": 4.0
+        },
         "specs": {
           "video": "1080p AVC (Director-Approved HD Master)",
           "audio": "Czech LPCM 2.0 Mono",
@@ -178,7 +198,11 @@
         "blurayUrl": "https://www.blu-ray.com/movies/The-Cremator-Blu-ray/249649/",
         "coverUrl": "./covers/cc-cremator.jpg",
         "fallbackImageUrl": "https://images.static-bluray.com/movies/covers/249649_large.jpg",
-        "scores": { "lb": 4.3, "video": 4.5, "audio": 4.5 },
+        "scores": {
+          "lb": 4.3,
+          "video": 4.5,
+          "audio": 4.5
+        },
         "specs": {
           "video": "1080p AVC (4K NFA Restoration)",
           "audio": "Czech LPCM 1.0 Mono",
@@ -203,7 +227,11 @@
         "blurayUrl": "https://www.blu-ray.com/movies/The-Cremator-Blu-ray/192053/",
         "coverUrl": "./covers/sr-cremator.jpg",
         "fallbackImageUrl": "https://images.static-bluray.com/movies/covers/192053_large.jpg",
-        "scores": { "lb": 4.3, "video": 4.0, "audio": 4.0 },
+        "scores": {
+          "lb": 4.3,
+          "video": 4.0,
+          "audio": 4.0
+        },
         "specs": {
           "video": "1080p AVC",
           "audio": "Czech LPCM 2.0 Mono",
@@ -238,7 +266,11 @@
         "blurayUrl": "https://www.blu-ray.com/movies/Diamonds-of-the-Night-Blu-ray/230472/",
         "coverUrl": "./covers/cc-diamonds.jpg",
         "fallbackImageUrl": "https://images.static-bluray.com/movies/covers/230472_large.jpg",
-        "scores": { "lb": 4.1, "video": 4.5, "audio": 4.5 },
+        "scores": {
+          "lb": 4.1,
+          "video": 4.5,
+          "audio": 4.5
+        },
         "specs": {
           "video": "1080p AVC (4K NFA Restoration)",
           "audio": "Czech/German LPCM 1.0 Mono",
@@ -265,7 +297,11 @@
         "blurayUrl": "https://www.blu-ray.com/movies/Diamonds-of-the-Night-Blu-ray/205194/",
         "coverUrl": "./covers/sr-diamonds.jpg",
         "fallbackImageUrl": "https://images.static-bluray.com/movies/covers/205194_large.jpg",
-        "scores": { "lb": 4.1, "video": 4.0, "audio": 4.0 },
+        "scores": {
+          "lb": 4.1,
+          "video": 4.0,
+          "audio": 4.0
+        },
         "specs": {
           "video": "1080p AVC (4K NFA Restoration)",
           "audio": "Czech/German LPCM 2.0 Mono",
@@ -300,7 +336,11 @@
         "blurayUrl": "https://www.blu-ray.com/movies/The-Fabulous-Baron-Munchausen-Blu-ray/179349/",
         "coverUrl": "./covers/sr-munchausen.jpg",
         "fallbackImageUrl": "https://www.secondrundvd.com/images/boxshots/large/munchausen.jpg",
-        "scores": { "lb": 4.2, "video": 4.5, "audio": 4.5 },
+        "scores": {
+          "lb": 4.2,
+          "video": 4.5,
+          "audio": 4.5
+        },
         "specs": {
           "video": "1080p AVC (4K Restoration)",
           "audio": "Czech LPCM 2.0 Dual Mono (24-bit)",
@@ -326,7 +366,11 @@
         "blurayUrl": "https://www.blu-ray.com/movies/The-Fabulous-Baron-Munchausen-Blu-ray/257113/",
         "coverUrl": "./covers/cc-munchausen.jpg",
         "fallbackImageUrl": "https://images.static-bluray.com/movies/covers/257113_large.jpg",
-        "scores": { "lb": 4.2, "video": 4.5, "audio": 4.5 },
+        "scores": {
+          "lb": 4.2,
+          "video": 4.5,
+          "audio": 4.5
+        },
         "specs": {
           "video": "1080p AVC (4K Restoration)",
           "audio": "Czech LPCM 1.0 Mono",
@@ -361,7 +405,11 @@
         "blurayUrl": "https://www.blu-ray.com/movies/Ikarie-XB-1-Blu-ray/233454/",
         "coverUrl": "./covers/sr-ikarie.jpg",
         "fallbackImageUrl": "https://images.static-bluray.com/movies/covers/233454_large.jpg",
-        "scores": { "lb": 3.8, "video": 4.0, "audio": 4.5 },
+        "scores": {
+          "lb": 3.8,
+          "video": 4.0,
+          "audio": 4.5
+        },
         "specs": {
           "video": "1080p AVC (4K NFA Restoration)",
           "audio": "Czech LPCM 2.0 Mono",
@@ -398,7 +446,11 @@
         "blurayUrl": "https://www.blu-ray.com/movies/The-Pied-Piper-and-JiAi-Barta-Shorts-Blu-ray/389039/",
         "coverUrl": "./covers/dc-pied-piper.jpg",
         "fallbackImageUrl": "https://images.static-bluray.com/movies/covers/389039_large.jpg",
-        "scores": { "lb": 4.2, "video": 4.5, "audio": 4.5 },
+        "scores": {
+          "lb": 4.2,
+          "video": 4.5,
+          "audio": 4.5
+        },
         "specs": {
           "video": "1080p AVC (New Restoration, Fidelity in Motion Encode)",
           "audio": "Czech DTS-HD MA 2.0 Mono",
@@ -436,7 +488,11 @@
         "blurayUrl": "https://www.blu-ray.com/movies/Zerograd-aka-City-Zero-Blu-ray/325083/",
         "coverUrl": "./covers/dc-zerograd.jpg",
         "fallbackImageUrl": "https://images.static-bluray.com/movies/covers/325083_large.jpg",
-        "scores": { "lb": 3.9, "video": 4.5, "audio": 4.5 },
+        "scores": {
+          "lb": 3.9,
+          "video": 4.5,
+          "audio": 4.5
+        },
         "specs": {
           "video": "1080p AVC (2K Mosfilm Restoration)",
           "audio": "Russian DTS-HD MA 2.0 Mono",
@@ -472,7 +528,11 @@
         "blurayUrl": "https://www.blu-ray.com/movies/Sampo-Blu-ray/319459/",
         "coverUrl": "./covers/dc-sampo.jpg",
         "fallbackImageUrl": "https://images.static-bluray.com/movies/covers/319459_large.jpg",
-        "scores": { "lb": 3.7, "video": 4.5, "audio": 4.5 },
+        "scores": {
+          "lb": 3.7,
+          "video": 4.5,
+          "audio": 4.5
+        },
         "specs": {
           "video": "1080p AVC (4K KAVI Restoration)",
           "audio": "Finnish DTS-HD MA 2.0",
@@ -508,7 +568,11 @@
         "blurayUrl": "https://www.blu-ray.com/movies/Planet-of-the-Vampires-4K-Blu-ray/416288/",
         "coverUrl": "./covers/rad-potv-4k.jpg",
         "fallbackImageUrl": "https://images.static-bluray.com/movies/covers/416288_large.jpg",
-        "scores": { "lb": 3.6, "video": 4.5, "audio": 4.0 },
+        "scores": {
+          "lb": 3.6,
+          "video": 4.5,
+          "audio": 4.0
+        },
         "specs": {
           "video": "2160p HEVC (Dolby Vision / HDR10)",
           "audio": "Italian & English DTS-HD MA 2.0 Mono + Alternate Kendall Schmidt Score",
@@ -547,7 +611,11 @@
         "blurayUrl": "https://www.blu-ray.com/movies/Dark-City-4K-Blu-ray/385227/",
         "coverUrl": "./covers/arrow-dark-city-4k.jpg",
         "fallbackImageUrl": "https://images.static-bluray.com/movies/covers/385227_large.jpg",
-        "scores": { "lb": 3.9, "video": 5.0, "audio": 5.0 },
+        "scores": {
+          "lb": 3.9,
+          "video": 5.0,
+          "audio": 5.0
+        },
         "specs": {
           "video": "2160p HEVC (New 4K OCN Scan, Dolby Vision / HDR10, Approved by DP Dariusz Wolski)",
           "audio": "English Dolby Atmos, TrueHD 7.1, DTS-HD MA 5.1 & 2.0",
