@@ -1,0 +1,72 @@
+[
+  {
+    "canonicalId": "valerie-and-her-week-of-wonders-1970",
+    "title": "Valerie and Her Week of Wonders",
+    "originalTitle": "Valerie a týden divů",
+    "year": 1970,
+    "director": "Jaromil Jireš",
+    "aspectRatio": "1.37:1",
+    "letterboxdUrl": "https://letterboxd.com/film/valerie-and-her-week-of-wonders/",
+    "editions": [
+      {
+        "id": "sr-valerie",
+        "label": "Second Run",
+        "spine": "SRBD 027",
+        "format": "Blu-ray",
+        "region": "Region B",
+        "releaseUrl": "https://www.secondrundvd.com/release_valerieBD.html",
+        "blurayUrl": "https://www.blu-ray.com/Valerie-and-Her-Week-of-Wonders/143917/",
+        "coverUrl": "./covers/sr-valerie.jpg",
+        "fallbackImageUrl": "https://www.secondrundvd.com/images/boxshots/large/valerieBD.jpg",
+        "scores": { "lb": 4.0, "video": 4.5, "audio": 4.0 },
+        "specs": {
+          "video": "1080p AVC (NFA HD Master)",
+          "audio": "Czech LPCM 2.0 Mono",
+          "subtitles": "English (Optional)",
+          "disc": "BD-50"
+        },
+        "specialFeatures": [
+          "Jaromil Jireš early short films",
+          "Illustrated booklet with essays and notes"
+        ],
+        "verdict": "Strong Region B pressing from Second Run with archival shorts and booklet.",
+        "notes": "Sourced from the Czech NFA restoration."
+      }
+    ]
+  },
+  {
+    "canonicalId": "the-cassandra-cat-1963",
+    "title": "The Cassandra Cat",
+    "originalTitle": "Až přijde kocour",
+    "year": 1963,
+    "director": "Vojtěch Jasný",
+    "aspectRatio": "2.35:1",
+    "letterboxdUrl": "https://letterboxd.com/film/when-the-cat-comes/",
+    "editions": [
+      {
+        "id": "sr-cassandra",
+        "label": "Second Run",
+        "spine": "SRBD 074",
+        "format": "Blu-ray",
+        "region": "Region Free (A/B/C)",
+        "releaseUrl": "https://www.secondrundvd.com/release_cassandraBD.html",
+        "blurayUrl": "https://www.blu-ray.com/movies/The-Cassandra-Cat-Blu-ray/315693/",
+        "coverUrl": "./covers/sr-cassandra.jpg",
+        "fallbackImageUrl": "https://www.secondrundvd.com/images/boxshots/large/cassandraBD.jpg",
+        "scores": { "lb": 4.1, "video": 4.5, "audio": 4.0 },
+        "specs": {
+          "video": "1080p AVC (4K NFA Restoration)",
+          "audio": "Czech LPCM 2.0 Mono (24-bit)",
+          "subtitles": "English (Optional)",
+          "disc": "BD-50"
+        },
+        "specialFeatures": [
+          "Tony Rayns video appreciation",
+          "Archival featurettes and booklet"
+        ],
+        "verdict": "Region-free Second Run release from the 4K Czech NFA restoration.",
+        "notes": "Uses Letterboxd's when-the-cat-comes slug."
+      }
+    ]
+  }
+]
