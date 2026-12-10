@@ -18,7 +18,11 @@
         "blurayUrl": "https://www.blu-ray.com/Valerie-and-Her-Week-of-Wonders/143917/",
         "coverUrl": "./covers/sr-valerie.jpg",
         "fallbackImageUrl": "https://www.secondrundvd.com/images/boxshots/large/valerieBD.jpg",
-        "scores": { "lb": 4.0, "video": 4.5, "audio": 4.0 },
+        "scores": {
+          "lb": 4.0,
+          "video": 4.5,
+          "audio": 4.0
+        },
         "specs": {
           "video": "1080p AVC (NFA HD Master)",
           "audio": "Czech LPCM 2.0 Mono",
@@ -53,7 +57,11 @@
         "blurayUrl": "https://www.blu-ray.com/movies/The-Cassandra-Cat-Blu-ray/315693/",
         "coverUrl": "./covers/sr-cassandra.jpg",
         "fallbackImageUrl": "https://www.secondrundvd.com/images/boxshots/large/cassandraBD.jpg",
-        "scores": { "lb": 4.1, "video": 4.5, "audio": 4.0 },
+        "scores": {
+          "lb": 4.1,
+          "video": 4.5,
+          "audio": 4.0
+        },
         "specs": {
           "video": "1080p AVC (4K NFA Restoration)",
           "audio": "Czech LPCM 2.0 Mono (24-bit)",
